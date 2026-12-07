@@ -57,4 +57,10 @@ The project uses an illustrative sample dataset containing student academic reco
 
 ## 👩‍💻 Project
 Developed as part of the CodeAlpha Internship.
+## 📸 Dashboard Preview
 
+### Student Performance Dashboard
+![Student Performance](Student_Performance.png)
+
+### Resource Allocation Dashboard
+![Resource Allocation](Resource_Allocation.png)
